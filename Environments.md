@@ -7,7 +7,8 @@
 # Planets 🪐
 
 ## Nexum
-### SUNNY-DAY 01
+SUNNY-DAY 01
+```
 sky.visibilityRange = 700
 sky.fogRange = 25 650
 sky.fogColor = 180 155 160
@@ -16,8 +17,10 @@ sun.angle = 9.0
 sun.color = 400 350 275 500
 dome.name = dome_blue00.fbx
 dome.height = 0
+```
 
-### SUNNY-DAY 02 - "CLIFFHANGER" v1
+SUNNY-DAY 02 - "CLIFFHANGER" v1
+```
 sky.visibilityRange = 700
 sky.fogRange = 100 625
 sky.fogColor = 170 145 140
@@ -26,8 +29,10 @@ sun.angle = 9.0
 sun.color = 400 350 275 500
 dome.name = dome_blue00.fbx
 dome.height = 10
+```
 
-### SUNNY-DAY YELLOW/TAN - "CLIFFHANGER" v1.25
+SUNNY-DAY YELLOW/TAN - "CLIFFHANGER" v1.25
+```
 sky.visibilityRange = 700
 sky.fogRange = 20 500
 sky.fogColor = 170 145 120
@@ -36,8 +41,10 @@ sun.angle = 9.0
 sun.color = 400 450 325 500
 dome.name = dome_blue00.fbx
 dome.height = 50
+```
 
-### SUNNY-DAY YELLOW - "CLIFFHANGER" v1.5
+SUNNY-DAY YELLOW - "CLIFFHANGER" v1.5
+```
 sky.visibilityRange = 700
 sky.fogRange = 20 500
 sky.fogColor = 165 145 102
@@ -46,8 +53,10 @@ sun.angle = 9.0
 sun.color = 250 300 200 500
 dome.name = dome_blue00.fbx
 dome.height = 50
+```
 
-### DUST-STORM - "CLIFFHANGER" v2.0
+DUST-STORM - "CLIFFHANGER" v2.0
+```
 sky.visibilityRange = 650
 sky.fogRange = 25 655
 sky.fogColor = 108 54 28 // 108 64 40
@@ -56,8 +65,10 @@ sun.angle = 8.15
 sun.color = 355 320 215 400
 dome.name = marsdome_dusk.fbx
 dome.height = 20
+```
 
-### Storm
+Storm
+```
 sky.visibilityRange = #
 sky.fogRange = # #
 sky.fogColor = # # #
@@ -66,6 +77,7 @@ sun.angle = #
 sun.color = # # # #
 dome.name = dome_blue00.fbx
 dome.height = 0
+```
 
 
 ## Titan
