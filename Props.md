@@ -4,9 +4,6 @@
 </p>
 <!-- HEADER IMAGE -->
 
-# Props
-Here is some information about props in UNITED WAR.
-
 ## Meteor Shower
 Originally inspired and worked from Forgotten Enemies.
 - Config: `meteor`
