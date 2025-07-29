@@ -1,11 +1,12 @@
+<!-- HEADER IMAGE -->
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/LordBramster/BZCC-United-War/refs/heads/main/Extras/Images/United_War_Stripes_Title_2.png">
+  <img width="100%" src="https://raw.githubusercontent.com/LordBramster/BZCC-United-War/refs/heads/main/Extras/Images/United_War_Stripes_Title_Info.png">
 </p>
+<!-- HEADER IMAGE -->
 
 # Planets 🪐
 
 ## Nexum
-
 ### SUNNY-DAY 01
 sky.visibilityRange = 700
 sky.fogRange = 25 650
@@ -67,7 +68,7 @@ dome.name = dome_blue00.fbx
 dome.height = 0
 
 
-# Titan
+## Titan
 (alt more ORG) -> sky.fogColor = 115 70 20 / sky.color 110 75 20 185 / sky.tilesize 500
 (alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
 
