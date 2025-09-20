@@ -27,8 +27,8 @@
 - EVENT_SOUND_17 = `abetty17.wav` | mission launch
 - EVENT_SOUND_18 = `abetty18.wav` | teamplaycolors enabled
 - EVENT_SOUND_19 = `abetty19.wav` | teamplaycolors disabled
-- EVENT_SOUND_20 = `abetty20.wav` | building busy
-- EVENT_SOUND_21 = `abetty21.wav` | ?
+- EVENT_SOUND_20 = `abetty20.wav` | ?
+- EVENT_SOUND_21 = `abetty21.wav` | building busy
 - EVENT_SOUND_22 = `abetty22.wav` | building started (recycler)
 - EVENT_SOUND_23 = `abetty23.wav` | building done    (recycler)
 - EVENT_SOUND_24 = `abetty24.wav` | building started (factory)
