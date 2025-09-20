@@ -20,8 +20,8 @@
 - EVENT_SOUND_12 = `abetty12.wav`	| lost a power plant
 - EVENT_SOUND_13 = `abetty13.wav`	| satellite view enabled
 - EVENT_SOUND_14 = `abetty14.wav`	| lost a generic building
-- EVENT_SOUND_15 = `abetty15.wav`	| satellite view enabled
-- EVENT_SOUND_16 = `abetty16.wav`	| satellite view disabled
+- EVENT_SOUND_15 = `abetty15.wav`	| satellite view activated
+- EVENT_SOUND_16 = `abetty16.wav`	| satellite view deactivated
 
 ### Custom
 - EVENT_SOUND_17 = `abetty17.wav` | mission launch
