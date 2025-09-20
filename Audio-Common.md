@@ -5,7 +5,7 @@
 <!-- HEADER IMAGE -->
 
 # Betty
-### `*betty.odf`
+### `*event.odf`
 - EVENT_SOUND_1 = `abetty1.wav`		| lost a generic unit
 - EVENT_SOUND_2 = `abetty2.wav`		| lost a defensive unit
 - EVENT_SOUND_3 = `abetty3.wav`		| lost an offensive unit
