@@ -80,9 +80,44 @@ dome.height = 0
 ```
 
 
-## Titan
-(alt more ORG) -> sky.fogColor = 115 70 20 / sky.color 110 75 20 185 / sky.tilesize 500
-(alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
+## Titan 🌑
+
+### Realistic
+> (alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
+```
+sky.visibilityRange = 500
+sky.fogRange = -60 425
+sky.fogColor = 110 80 40
+sky.ambientColor = 60 30 10
+sky.uvspeed 12 5.5
+sky.tilesize 500
+sky.color 110 80 40 200
+
+sun.angle = 7.5
+sun.color = 255 220 170 355
+sun.size 35
+sun.texturename coresun.tga
+
+dome.name = marsdome.fbx
+dome.height = 1
+
+rain.onperiod 0
+rain.size 1 32
+rain.speed 10
+rain.blocksize 100
+rain.color 100 60 10 100
+rain.direction -88
+
+sprites.select 1
+sprites.color 255 255 255 255
+sprites.roll -50
+sprites.size 60
+sprites.texturename saturn1.tga //optional
+```
+
+### Previous: Dark/BZ-ified
+> (alt more ORG) -> sky.fogColor = 115 70 20 / sky.color 110 75 20 185 / sky.tilesize 500
+> (alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
 
 ```
 sky.visibilityRange = 400
