@@ -81,9 +81,9 @@ dome.height = 0
 
 
 ## Titan 🌑
+> (alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
 
 ### Realistic
-> (alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
 ```
 sky.visibilityRange = 500
 sky.fogRange = -60 425
@@ -117,8 +117,6 @@ sprites.texturename saturn1.tga //optional
 
 ### Previous: Dark/BZ-ified
 > (alt more ORG) -> sky.fogColor = 115 70 20 / sky.color 110 75 20 185 / sky.tilesize 500
-> (alt HD saturn) -> sprites.texturename saturn1.tga / sprites.color 255 185 170 170 / sprites.size 40 / sprites.roll 50
-
 ```
 sky.visibilityRange = 400
 sky.fogRange = -60 385
