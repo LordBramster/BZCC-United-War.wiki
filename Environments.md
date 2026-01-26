@@ -130,7 +130,7 @@ sun.angle = 7.5
 sun.color = 255 150 50 255
 sun.size 20
 
-dome.name = titan?
+dome.name = titandome.fbx
 dome.height = 10
 
 rain.onperiod 0
