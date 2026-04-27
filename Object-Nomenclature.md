@@ -1,6 +1,13 @@
+<!-- HEADER IMAGE -->
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/LordBramster/BZCC-United-War/refs/heads/main/Extras/Images/United_War_Stripes_Title_Info.png">
+</p>
+<!-- HEADER IMAGE -->
+
+# Objects 🌴
 Assets (models, ODFs, and more) follow these naming conventions:
 
-### Units
+## Units
 
 `<Faction-Letter><Class-Letter><Name>##_<Variant-Letter>`
 
@@ -29,7 +36,7 @@ uvtank00x.odf (Empty Tank)
 uvscarr00z.odf (Prop Flier Carrier)
 ```
 
-### Props
+## Props
 
 `p<Class-Letter><Category-Letter><Name>##`
 
@@ -51,6 +58,7 @@ c - colony
 d - desert
 ```
 
+(Optional)
 ```
 f - Scion
 i - UAN/ISDF
@@ -64,7 +72,8 @@ prdrock00.odf (Desert Rock)
 pbcrefin00.odf (Colony Refinery)
 psxcrys00.odf (Excavated Crystal Scrap)
 ```
-###FX
+
+## FX
 
 `fx<Category><Name>`
 
