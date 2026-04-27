@@ -2,7 +2,7 @@ Assets (models, ODFs, and more) follow these naming conventions:
 
 ### Units
 
-> <Faction-Letter><Class-Letter><Name>##_<Variant-Letter>
+`<Faction-Letter><Class-Letter><Name>##_<Variant-Letter>`
 
 ### Category
 ```
@@ -31,7 +31,7 @@ uvscarr00z.odf (Prop Flier Carrier)
 
 ### Props
 
-> p<Class-Letter><Category-Letter><Name>##
+`p<Class-Letter><Category-Letter><Name>##`
 
 ```
 pa - artifact
@@ -66,7 +66,7 @@ psxcrys00.odf (Excavated Crystal Scrap)
 ```
 ###FX
 
-> fx<Category><Name>
+`fx<Category><Name>`
 
 ### Examples
 
