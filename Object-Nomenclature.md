@@ -14,17 +14,21 @@ Assets (models, ODFs, and more) follow these naming conventions:
 ### Category
 ```
 v - Vehicle
-vs - Flier (Air/Space)
 b - Building
 p - Powerup
 s - Soldier (Pilot/Soldier)
 ```
 ### Variants
 ```
-x - Empty / No Pilot
-e - Experimental
-z - Prop / Sleep
-v - Upgraded?
+*s - Flier (Space)
+*a - Flier (Air)
+*u - Underground
+*w - Watercraft
+
+*_x - Empty / No Pilot
+*_e - Experimental
+*_z - Prop / Sleep
+*_v - Upgraded?
 ```
 ### Examples
 ```
