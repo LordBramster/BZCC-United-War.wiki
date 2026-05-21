@@ -6,8 +6,16 @@
 
 # Instant Action / Multiplayer Instant 🎮
 
-## Pathpoints
+## Aware 1.3 Options
+```c++
+options_instant_string27 = "Instant Action" // TITLE
+options_instant_string28 = "Destroy the enemy Recycler." // DESCRIPTION
+options_instant_string29 = "Ohio Rizz" // MAP NAME
+options_instant_string30 = "BANE" // PLANET NAME
+options_instant_string31 = "bane.fbx" // UNITED WAR SUPPORTED INF REDUX FOR SHELL PLANET VIEWER
 ```
+## Pathpoints
+```c++
 scrapmeteor#
 scraprock#
 scrapfield#
