@@ -29,6 +29,7 @@ s - Soldier (Pilot/Soldier)
 *_e - Experimental
 *_z - Prop / Sleep
 *_v - Upgraded?
+*_m - Mission-specific
 ```
 ### Examples
 ```
